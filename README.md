@@ -1,0 +1,2 @@
+# egkai-models
+EGKAICore
